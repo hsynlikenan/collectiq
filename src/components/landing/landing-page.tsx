@@ -308,7 +308,8 @@ function Pricing({ ctaHref }: { ctaHref: string }) {
     <section id="pricing" className="scroll-mt-16 py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading eyebrow={t.pricing.eyebrow} title={t.pricing.title} subtitle={t.pricing.subtitle} />
-        <div className="mt-14 grid gap-6 lg:grid-cols-3">
+        <p className="mx-auto mt-6 max-w-2xl text-center text-sm font-medium text-pretty text-foreground/80">{t.pricing.note}</p>
+        <div className="mt-12 grid gap-6 lg:grid-cols-3">
           {t.pricing.plans.map((plan, i) => {
             const featured = i === 1;
             return (
@@ -316,7 +317,7 @@ function Pricing({ ctaHref }: { ctaHref: string }) {
                 key={plan.name}
                 className={cn(
                   "relative flex flex-col rounded-2xl border p-7",
-                  featured ? "border-navy-900 bg-navy-950 text-white shadow-xl shadow-navy-900/20" : "bg-background shadow-sm",
+                  featured ? "border-navy-900 bg-navy-950 text-white shadow-xl shadow-navy-900/20 ring-2 ring-brand-500/60 ring-offset-2 ring-offset-background" : "bg-background shadow-sm",
                 )}
               >
                 {featured && (
